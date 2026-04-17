@@ -19,10 +19,10 @@ const BrandBar = () => {
         className="pointer-events-none absolute right-0 top-0 h-full w-10 md:w-32 
   bg-gradient-to-l from-white via-white/90 to-transparent z-10"
       />
-      <div className="h-px bg-gray-200 w-full" />
+      {/* <div className="h-px bg-gray-200 w-full" /> */}
 
       {/* Logos */}
-      <div className="max-w-6xl py-3 mx-auto px-6">
+      {/* <div className="max-w-6xl py-3 mx-auto px-6">
         <div className="flex items-center gap-20 py-2 animate-marquee whitespace-nowrap">
           <img src={DmartLogo} alt="DMart" className="h-10 object-contain" />
           <img
@@ -37,7 +37,7 @@ const BrandBar = () => {
             alt="The Souled Store"
             className="h-10 object-contain"
           />
-          {/* duplicate */}
+          duplicate
           <img src={DmartLogo} alt="DMart" className="h-10 object-contain" />
           <img
             src={DecathlonLogo}
@@ -52,10 +52,10 @@ const BrandBar = () => {
             className="h-10 object-contain"
           />
         </div>
-      </div>
+      </div> */}
 
       {/* Bottom Divider */}
-      <div className="h-px bg-gray-200 w-full" />
+      {/* <div className="h-px bg-gray-200 w-full" /> */}
     </section>
   );
 };
